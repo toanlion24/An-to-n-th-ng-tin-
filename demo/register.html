@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng ký tài khoản</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Demo tuân thủ Luật An ninh mạng</h1>
+    <p class="subtitle">Đăng ký tài khoản</p>
+  </header>
+  <main class="page-content">
+    <a href="index.html" class="back-link">← Quay lại trang chủ</a>
+
+    <h1>Đăng ký tài khoản</h1>
+    <p>Form dưới đây minh họa việc thu thập thông tin khi đăng ký và <strong>checkbox đồng ý thu thập, xử lý dữ liệu</strong> theo Luật An ninh mạng và quy định pháp luật Việt Nam. Demo không gửi hoặc lưu dữ liệu thật.</p>
+
+    <form id="register-form" novalidate>
+      <div class="form-group">
+        <label for="name">Họ và tên <span style="color:#c53030">*</span></label>
+        <input type="text" id="name" name="name" required placeholder="Nguyễn Văn A">
+      </div>
+      <div class="form-group">
+        <label for="email">Email <span style="color:#c53030">*</span></label>
+        <input type="email" id="email" name="email" required placeholder="email@example.com">
+      </div>
+      <div class="form-group">
+        <label for="phone">Số điện thoại</label>
+        <input type="tel" id="phone" name="phone" placeholder="0901234567">
+      </div>
+
+      <div class="checkbox-group">
+        <input type="checkbox" id="consent" name="consent" required>
+        <label for="consent">
+          Tôi đã đọc và đồng ý với <a href="privacy.html" target="_blank" rel="noopener">Chính sách bảo mật</a> và việc thu thập, xử lý dữ liệu cá nhân theo quy định của Luật An ninh mạng (24/2018/QH14), Nghị định 53/2022/NĐ-CP và pháp luật Việt Nam có liên quan. <span style="color:#c53030">*</span>
+        </label>
+      </div>
+
+      <div id="form-message"></div>
+      <button type="submit" class="btn" id="submit-btn">Đăng ký</button>
+    </form>
+  </main>
+  <footer>
+    <p>Demo minh họa – Bài tập lớn môn ATTT. Mã nguồn trong thư mục <code>demo/</code>.</p>
+  </footer>
+  <script>
+    (function() {
+      var form = document.getElementById('register-form');
+      var message = document.getElementById('form-message');
+      var submitBtn = document.getElementById('submit-btn');
+
+      form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        message.innerHTML = '';
+        message.className = '';
+
+        var name = document.getElementById('name').value.trim();
+        var email = document.getElementById('email').value.trim();
+        var consent = document.getElementById('consent').checked;
+
+        if (!name || !email) {
+          message.className = 'alert';
+          message.textContent = 'Vui lòng điền đầy đủ họ tên và email.';
+          return;
+        }
+        if (!consent) {
+          message.className = 'alert';
+          message.textContent = 'Bạn cần đồng ý với Chính sách bảo mật và việc thu thập dữ liệu theo quy định pháp luật Việt Nam để đăng ký.';
+          return;
+        }
+
+        message.className = 'alert success';
+        message.textContent = 'Demo: Form đã hợp lệ. Trong thực tế, dữ liệu sẽ được gửi đến máy chủ và lưu trữ tại Việt Nam theo Luật An ninh mạng và Nghị định 53/2022. Ở đây không lưu dữ liệu thật.';
+        submitBtn.disabled = true;
+      });
+    })();
+  </script>
+</body>
+</html>

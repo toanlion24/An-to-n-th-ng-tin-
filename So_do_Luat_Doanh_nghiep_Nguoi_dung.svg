@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#555"/>
+    </marker>
+    <filter id="shadow" x="-2" y="-2" width="104" height="104">
+      <feDropShadow dx="1" dy="1" stdDeviation="2" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+  <!-- Title -->
+  <text x="410" y="28" text-anchor="middle" font-weight="bold" font-size="15" fill="#1a365d">S� � t�ng quan: Lu�t  Doanh nghi�p  Ng��i d�ng</text>
+  <text x="410" y="48" text-anchor="middle" font-size="11" fill="#666">(Lu�t An ninh m�ng 2018 + Ngh� �nh 53/2022)</text>
+
+  <!-- Law box -->
+  <g filter="url(#shadow)">
+    <rect x="20" y="70" width="200" height="280" rx="8" fill="#e8eef7" stroke="#2b6cb0" stroke-width="1.5"/>
+    <text x="120" y="98" text-anchor="middle" font-weight="bold" fill="#1a365d">Lu�t ANM 2018 + N 53</text>
+    <line x1="40" y1="108" x2="200" y2="108" stroke="#2b6cb0" stroke-width="0.5"/>
+    <text x="120" y="132" text-anchor="middle" fill="#2d3748">Ph�m vi i�u ch�nh</text>
+    <text x="120" y="154" text-anchor="middle" fill="#2d3748">Tr�ch nhi�m DN</text>
+    <text x="120" y="176" text-anchor="middle" fill="#2d3748">L�u tr� d� li�u t�i VN</text>
+    <text x="120" y="198" text-anchor="middle" fill="#2d3748">Quy�n v� tr�ch nhi�m</text>
+    <text x="120" y="218" text-anchor="middle" fill="#2d3748">ng��i d�ng</text>
+  </g>
+
+  <!-- Business box -->
+  <g filter="url(#shadow)">
+    <rect x="310" y="70" width="200" height="280" rx="8" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5"/>
+    <text x="410" y="98" text-anchor="middle" font-weight="bold" fill="#1b5e20">Doanh nghi�p</text>
+    <line x1="330" y1="108" x2="490" y2="108" stroke="#2e7d32" stroke-width="0.5"/>
+    <text x="410" y="132" text-anchor="middle" fill="#2d3748">X�c th�c ng��i d�ng</text>
+    <text x="410" y="154" text-anchor="middle" fill="#2d3748">G� n�i dung 24h</text>
+    <text x="410" y="176" text-anchor="middle" fill="#2d3748">L�u nh�t k�</text>
+    <text x="410" y="198" text-anchor="middle" fill="#2d3748">L�u tr� 3 nh�m d� li�u</text>
+  </g>
+
+  <!-- User box -->
+  <g filter="url(#shadow)">
+    <rect x="600" y="70" width="200" height="280" rx="8" fill="#fff3e0" stroke="#e65100" stroke-width="1.5"/>
+    <text x="700" y="98" text-anchor="middle" font-weight="bold" fill="#bf360c">Ng��i d�ng</text>
+    <line x1="620" y1="108" x2="780" y2="108" stroke="#e65100" stroke-width="0.5"/>
+    <text x="700" y="142" text-anchor="middle" fill="#2d3748">Quy�n b�o v� d� li�u</text>
+    <text x="700" y="164" text-anchor="middle" fill="#2d3748">Tr�ch nhi�m kh�ng vi ph�m</text>
+  </g>
+
+  <!-- Arrows: Law to Business -->
+  <path d="M 220 180 L 300 180" stroke="#555" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <text x="260" y="172" text-anchor="middle" font-size="10" fill="#555">�p d�ng</text>
+
+  <!-- Arrows: Law to User -->
+  <path d="M 220 200 L 260 200 L 260 320 L 590 320" stroke="#555" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <text x="400" y="312" text-anchor="middle" font-size="10" fill="#555">�p d�ng</text>
+
+  <!-- Arrows: Tr�ch nhi�m DN -> 4 items in Business -->
+  <path d="M 200 154 L 310 132" stroke="#2e7d32" stroke-width="1" stroke-dasharray="4 2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 200 154 L 310 154" stroke="#2e7d32" stroke-width="1" stroke-dasharray="4 2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 200 154 L 310 176" stroke="#2e7d32" stroke-width="1" stroke-dasharray="4 2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 200 154 L 310 198" stroke="#2e7d32" stroke-width="1" stroke-dasharray="4 2" fill="none" marker-end="url(#arrow)"/>
+
+  <!-- Arrow: L�u tr� d� li�u -> L�u tr� 3 nh�m -->
+  <path d="M 200 176 L 310 198" stroke="#2b6cb0" stroke-width="1" stroke-dasharray="4 2" fill="none" marker-end="url(#arrow)"/>
+
+  <!-- Arrows: Quy�n v� tr�ch nhi�m ND -> 2 items in User -->
+  <path d="M 200 198 L 590 142" stroke="#e65100" stroke-width="1" stroke-dasharray="4 2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 200 198 L 590 164" stroke="#e65100" stroke-width="1" stroke-dasharray="4 2" fill="none" marker-end="url(#arrow)"/>
+
+  <!-- Legend -->
+  <rect x="20" y="362" width="12" height="12" fill="#e8eef7" stroke="#2b6cb0"/>
+  <text x="36" y="372" font-size="11" fill="#444">Lu�t</text>
+  <rect x="100" y="362" width="12" height="12" fill="#e8f5e9" stroke="#2e7d32"/>
+  <text x="116" y="372" font-size="11" fill="#444">Doanh nghi�p</text>
+  <rect x="220" y="362" width="12" height="12" fill="#fff3e0" stroke="#e65100"/>
+  <text x="236" y="372" font-size="11" fill="#444">Ng��i d�ng</text>
+</svg>

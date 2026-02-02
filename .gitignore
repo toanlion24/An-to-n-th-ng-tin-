@@ -1,0 +1,12 @@
+# Word temp files
+~$*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.cursor/
+.vscode/
+*.swp
+*.swo

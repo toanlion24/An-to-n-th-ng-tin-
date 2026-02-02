@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sơ đồ: Luật – Doanh nghiệp – Người dùng</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        margin: 0;
+        padding: 24px;
+        background: #f5f5f5;
+        color: #2d3748;
+      }
+      .diagram-wrap {
+        max-width: 900px;
+        margin: 0 auto;
+        background: #fff;
+        padding: 24px;
+        border-radius: 8px;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+      }
+      h1 {
+        text-align: center;
+        font-size: 1.15rem;
+        color: #1a365d;
+        margin: 0 0 4px;
+      }
+      .subtitle {
+        text-align: center;
+        font-size: 0.9rem;
+        color: #666;
+        margin: 0 0 24px;
+      }
+      .flow-row {
+        display: flex;
+        align-items: stretch;
+        justify-content: center;
+        gap: 16px;
+        flex-wrap: wrap;
+      }
+      .box {
+        flex: 1;
+        min-width: 200px;
+        max-width: 280px;
+        border-radius: 8px;
+        padding: 0;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        border: 1.5px solid;
+      }
+      .box-law {
+        background: #e8eef7;
+        border-color: #2b6cb0;
+      }
+      .box-biz {
+        background: #e8f5e9;
+        border-color: #2e7d32;
+      }
+      .box-user {
+        background: #fff3e0;
+        border-color: #e65100;
+      }
+      .box-title {
+        padding: 12px 16px;
+        font-weight: bold;
+        font-size: 0.95rem;
+        text-align: center;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+      }
+      .box-law .box-title {
+        color: #1a365d;
+      }
+      .box-biz .box-title {
+        color: #1b5e20;
+      }
+      .box-user .box-title {
+        color: #bf360c;
+      }
+      .box-list {
+        list-style: none;
+        margin: 0;
+        padding: 12px 16px;
+      }
+      .box-list li {
+        padding: 6px 0;
+        font-size: 0.9rem;
+        line-height: 1.35;
+        position: relative;
+        padding-left: 14px;
+      }
+      .box-list li::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 10px;
+        width: 5px;
+        height: 5px;
+        border-radius: 50%;
+        background: currentColor;
+        opacity: 0.6;
+      }
+      .arrow-connector {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 40px;
+        padding: 0 8px;
+      }
+      .arrow-connector span {
+        font-size: 1.5rem;
+        color: #555;
+        line-height: 1;
+      }
+      .arrow-label {
+        font-size: 0.75rem;
+        color: #666;
+        text-align: center;
+        margin-top: 2px;
+      }
+      .legend {
+        display: flex;
+        justify-content: center;
+        gap: 24px;
+        margin-top: 20px;
+        padding-top: 16px;
+        border-top: 1px solid #e2e8f0;
+        font-size: 0.85rem;
+        color: #555;
+      }
+      .legend-item {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .legend-dot {
+        width: 12px;
+        height: 12px;
+        border-radius: 3px;
+        border: 1px solid;
+      }
+      .legend-dot.law {
+        background: #e8eef7;
+        border-color: #2b6cb0;
+      }
+      .legend-dot.biz {
+        background: #e8f5e9;
+        border-color: #2e7d32;
+      }
+      .legend-dot.user {
+        background: #fff3e0;
+        border-color: #e65100;
+      }
+      @media print {
+        body {
+          background: #fff;
+        }
+        .diagram-wrap {
+          box-shadow: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="diagram-wrap">
+      <h1>Hình 1. Sơ đồ tổng quan: Luật – Doanh nghiệp – Người dùng</h1>
+      <p class="subtitle">(Luật An ninh mạng 2018 + Nghị định 53/2022)</p>
+
+      <div class="flow-row">
+        <!-- Luật -->
+        <div class="box box-law">
+          <div class="box-title">Luật ANM 2018 + NĐ 53</div>
+          <ul class="box-list">
+            <li>Phạm vi điều chỉnh</li>
+            <li>Trách nhiệm DN</li>
+            <li>Lưu trữ dữ liệu tại VN</li>
+            <li>Quyền và trách nhiệm người dùng</li>
+          </ul>
+        </div>
+
+        <div class="arrow-connector">
+          <span>→</span>
+          <div class="arrow-label">áp dụng</div>
+        </div>
+
+        <!-- Doanh nghiệp -->
+        <div class="box box-biz">
+          <div class="box-title">Doanh nghiệp</div>
+          <ul class="box-list">
+            <li>Xác thực người dùng</li>
+            <li>Gỡ nội dung 24h</li>
+            <li>Lưu nhật ký</li>
+            <li>Lưu trữ 3 nhóm dữ liệu</li>
+          </ul>
+        </div>
+
+        <div class="arrow-connector">
+          <span>→</span>
+          <div class="arrow-label">áp dụng</div>
+        </div>
+
+        <!-- Người dùng -->
+        <div class="box box-user">
+          <div class="box-title">Người dùng</div>
+          <ul class="box-list">
+            <li>Quyền bảo vệ dữ liệu</li>
+            <li>Trách nhiệm không vi phạm</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="legend">
+        <span class="legend-item"
+          ><span class="legend-dot law"></span> Luật</span
+        >
+        <span class="legend-item"
+          ><span class="legend-dot biz"></span> Doanh nghiệp</span
+        >
+        <span class="legend-item"
+          ><span class="legend-dot user"></span> Người dùng</span
+        >
+      </div>
+    </div>
+  </body>
+</html>

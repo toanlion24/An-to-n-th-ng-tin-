@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trang quản trị (minh họa)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Demo tuân thủ Luật An ninh mạng</h1>
+    <p class="subtitle">Trang quản trị – Minh họa nhật ký và lưu trữ dữ liệu tại VN</p>
+  </header>
+  <main class="page-content">
+    <a href="index.html" class="back-link">← Quay lại trang chủ</a>
+
+    <h1>Trang quản trị (minh họa)</h1>
+    <p>Trang này <strong>giả lập</strong> hai nghĩa vụ của doanh nghiệp theo Luật An ninh mạng và Nghị định 53/2022:</p>
+    <ul>
+      <li><strong>Lưu nhật ký hệ thống</strong> để phục vụ điều tra, xử lý hành vi vi phạm pháp luật về an ninh mạng (Điều 26.2 Luật An ninh mạng; thời hạn lưu nhật ký tối thiểu 12 tháng theo Nghị định 53).</li>
+      <li><strong>Lưu trữ dữ liệu tại Việt Nam</strong>: dữ liệu cá nhân, dữ liệu do người dùng tạo ra, dữ liệu về mối quan hệ (Điều 26.3, Nghị định 53; thời hạn lưu trữ tối thiểu 24 tháng).</li>
+    </ul>
+    <p><em>Dữ liệu dưới đây là dữ liệu mẫu, không phải dữ liệu thật.</em></p>
+
+    <h2>1. Nhật ký truy cập hệ thống (giả lập)</h2>
+    <p>Minh họa nhật ký phục vụ điều tra, xử lý vi phạm – lưu trữ tối thiểu 12 tháng.</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Thời gian</th>
+          <th>IP / Nguồn</th>
+          <th>Hành động</th>
+          <th>Kết quả</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>2025-02-02 10:15:32</td>
+          <td>113.161.xxx.xxx</td>
+          <td>Đăng nhập</td>
+          <td>Thành công</td>
+        </tr>
+        <tr>
+          <td>2025-02-02 10:14:01</td>
+          <td>113.161.xxx.xxx</td>
+          <td>Truy cập trang Chính sách bảo mật</td>
+          <td>—</td>
+        </tr>
+        <tr>
+          <td>2025-02-02 10:12:00</td>
+          <td>113.161.xxx.xxx</td>
+          <td>Truy cập trang Đăng ký</td>
+          <td>—</td>
+        </tr>
+        <tr>
+          <td>2025-02-01 16:22:11</td>
+          <td>42.112.xxx.xxx</td>
+          <td>Đăng xuất</td>
+          <td>Thành công</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>2. Dữ liệu lưu trữ tại Việt Nam (giả lập)</h2>
+    <p>Minh họa ba nhóm dữ liệu phải lưu trữ tại Việt Nam theo Nghị định 53/2022 – thời hạn tối thiểu 24 tháng.</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Loại dữ liệu</th>
+          <th>Mô tả (mẫu)</th>
+          <th>Vị trí lưu trữ</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Dữ liệu cá nhân</td>
+          <td>Họ tên, email, số điện thoại (đã mã hóa/ẩn một phần trong demo)</td>
+          <td>Máy chủ tại Việt Nam (VN)</td>
+        </tr>
+        <tr>
+          <td>Dữ liệu do người dùng tạo ra</td>
+          <td>Tên tài khoản, thời gian đăng ký, lịch sử thao tác</td>
+          <td>Máy chủ tại Việt Nam (VN)</td>
+        </tr>
+        <tr>
+          <td>Dữ liệu về mối quan hệ</td>
+          <td>Danh sách kết nối, nhóm (nếu có)</td>
+          <td>Máy chủ tại Việt Nam (VN)</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="privacy-block">
+      <strong>Lưu ý:</strong> Đây chỉ là giao diện minh họa. Trong thực tế, doanh nghiệp phải triển khai hệ thống lưu trữ, đồng bộ theo thời gian thực, sao lưu định kỳ (ít nhất 7 ngày/lần) và đảm bảo bảo mật theo Nghị định 53/2022.
+    </div>
+  </main>
+  <footer>
+    <p>Demo minh họa – Bài tập lớn môn ATTT. Mã nguồn trong thư mục <code>demo/</code>.</p>
+  </footer>
+</body>
+</html>
